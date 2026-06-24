@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Cosmo Curi — Welcome</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="scene">
+      <svg class="sky" preserveAspectRatio="xMidYMid slice" viewBox="0 0 1200 800" aria-hidden>
+        <defs>
+          <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#081830" />
+            <stop offset="40%" stop-color="#0c2f5c" />
+            <stop offset="100%" stop-color="#070f22" />
+          </linearGradient>
+
+          <radialGradient id="starGlow" cx="50%" cy="50%">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9" />
+            <stop offset="40%" stop-color="#a8d8ff" stop-opacity="0.35" />
+            <stop offset="100%" stop-color="#0b1830" stop-opacity="0" />
+          </radialGradient>
+
+          <radialGradient id="sunGlow" cx="50%" cy="50%">
+            <stop offset="0%" stop-color="#fffde8" stop-opacity="1" />
+            <stop offset="18%" stop-color="#fff3b8" stop-opacity="0.9" />
+            <stop offset="45%" stop-color="#ffd36b" stop-opacity="0.7" />
+            <stop offset="70%" stop-color="#ffaf5a" stop-opacity="0.45" />
+            <stop offset="100%" stop-color="#ff7a4f" stop-opacity="0" />
+          </radialGradient>
+
+          <radialGradient id="sunCore" cx="50%" cy="50%">
+            <stop offset="0%" stop-color="#ffffff" />
+            <stop offset="40%" stop-color="#fff9d3" />
+            <stop offset="70%" stop-color="#f5d87b" />
+            <stop offset="100%" stop-color="#ffae57" stop-opacity="0.6" />
+          </radialGradient>
+
+          <radialGradient id="marsGrad" cx="50%" cy="50%">
+            <stop offset="0%" stop-color="#ffb38c" />
+            <stop offset="40%" stop-color="#ff7f50" />
+            <stop offset="100%" stop-color="#8b2f25" />
+          </radialGradient>
+
+          <radialGradient id="venusGrad" cx="50%" cy="50%">
+            <stop offset="0%" stop-color="#fff7ca" />
+            <stop offset="100%" stop-color="#d3c27a" />
+          </radialGradient>
+
+          <radialGradient id="saturnGrad" cx="50%" cy="50%">
+            <stop offset="0%" stop-color="#c9e0ff" />
+            <stop offset="100%" stop-color="#6b8aac" />
+          </radialGradient>
+
+          <linearGradient id="shootTrail" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+            <stop offset="60%" stop-color="#bde7ff" stop-opacity="0.4" />
+            <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+          </linearGradient>
+        </defs>
+
+        <rect width="100%" height="100%" fill="url(#skyGrad)" />
+
+        <!-- background stars -->
+        <g fill="#ffffff" opacity="0.9">
+          <circle cx="40" cy="50" r="1" />
+          <circle cx="84" cy="26" r="0.9" />
+          <circle cx="132" cy="78" r="1.1" />
+          <circle cx="210" cy="42" r="0.8" />
+          <circle cx="248" cy="96" r="1.0" />
+          <circle cx="320" cy="34" r="0.9" />
+          <circle cx="398" cy="60" r="1.2" />
+          <circle cx="470" cy="90" r="0.7" />
+          <circle cx="540" cy="48" r="0.8" />
+          <circle cx="610" cy="84" r="1.1" />
+          <circle cx="700" cy="26" r="0.9" />
+          <circle cx="770" cy="72" r="1.0" />
+          <circle cx="840" cy="36" r="0.9" />
+          <circle cx="920" cy="90" r="1.3" />
+          <circle cx="1000" cy="30" r="0.8" />
+          <circle cx="1080" cy="75" r="1.0" />
+          <circle cx="130" cy="190" r="1.2" />
+          <circle cx="210" cy="170" r="1.0" />
+          <circle cx="290" cy="220" r="1.3" />
+          <circle cx="360" cy="140" r="0.9" />
+          <circle cx="460" cy="150" r="1.1" />
+          <circle cx="560" cy="190" r="1.0" />
+          <circle cx="660" cy="130" r="1.2" />
+          <circle cx="760" cy="195" r="0.8" />
+          <circle cx="840" cy="180" r="1.1" />
+          <circle cx="940" cy="145" r="0.9" />
+          <circle cx="1050" cy="215" r="1.3" />
+          <circle cx="180" cy="30" r="0.9" />
+          <circle cx="240" cy="80" r="1.4" />
+          <circle cx="320" cy="120" r="0.7" />
+          <circle cx="420" cy="60" r="1.0" />
+          <circle cx="560" cy="20" r="1.1" />
+          <circle cx="640" cy="180" r="0.8" />
+          <circle cx="720" cy="35" r="0.9" />
+          <circle cx="820" cy="95" r="1.2" />
+          <circle cx="950" cy="60" r="1.0" />
+          <circle cx="1080" cy="135" r="1.2" />
+          <circle cx="150" cy="130" r="0.8" />
+          <circle cx="210" cy="95" r="1.0" />
+          <circle cx="360" cy="90" r="0.9" />
+          <circle cx="470" cy="28" r="0.7" />
+          <circle cx="740" cy="120" r="1.0" />
+          <circle cx="820" cy="20" r="0.9" />
+          <circle cx="930" cy="150" r="1.1" />
+          <circle cx="1010" cy="90" r="0.8" />
+        </g>
+
+        <!-- glowing star clusters -->
+        <circle cx="190" cy="110" r="6" fill="url(#starGlow)" opacity="0.55" />
+        <circle cx="540" cy="80" r="8" fill="url(#starGlow)" opacity="0.45" />
+        <circle cx="860" cy="130" r="5" fill="url(#starGlow)" opacity="0.5" />
+
+        <!-- sun -->
+        <g opacity="0.96">
+          <circle cx="240" cy="175" r="78" fill="url(#sunGlow)" />
+          <circle cx="240" cy="175" r="48" fill="url(#sunCore)" />
+          <circle cx="240" cy="175" r="26" fill="#fffdf0" />
+          <circle cx="240" cy="175" r="96" fill="none" stroke="rgba(255,221,110,0.18)" stroke-width="14" />
+          <circle cx="240" cy="175" r="112" fill="none" stroke="rgba(255,190,130,0.10)" stroke-width="20" />
+        </g>
+
+        <!-- planets -->
+        <g>
+          <g transform="translate(980,170)">
+            <circle cx="0" cy="0" r="48" fill="url(#venusGrad)" />
+            <ellipse cx="-8" cy="10" rx="22" ry="10" fill="rgba(255,255,255,0.16)" />
+            <path d="M-18,-16 C-8,-20 10,-18 18,-10" fill="none" stroke="rgba(255,245,180,0.5)" stroke-width="3" opacity="0.7" />
+            <circle cx="-10" cy="-6" r="10" fill="#fff9d0" opacity="0.55" />
+            <circle cx="14" cy="8" r="6" fill="#eae1b5" opacity="0.45" />
+          </g>
+          <g transform="translate(220,620)">
+            <circle cx="0" cy="0" r="58" fill="url(#marsGrad)" />
+            <rect x="-26" y="-18" width="14" height="14" rx="3" fill="rgba(255,245,210,0.35)" transform="rotate(-15)" />
+            <rect x="2" y="8" width="12" height="12" rx="2" fill="rgba(255,245,210,0.22)" transform="rotate(-30)" />
+            <polygon points="-10,10 -2,20 10,18 18,8 10,-2 -2,-4" fill="rgba(255,230,200,0.28)" opacity="0.75" />
+            <circle cx="-18" cy="-12" r="12" fill="#ffbea2" opacity="0.7" />
+            <circle cx="20" cy="18" r="8" fill="#c24a32" opacity="0.6" />
+          </g>
+          <g id="bluePlanet" transform="translate(740,500)">
+            <circle cx="0" cy="0" r="72" fill="url(#saturnGrad)" />
+            <ellipse cx="0" cy="14" rx="118" ry="22" fill="rgba(255,255,255,0.18)" />
+            <ellipse cx="0" cy="14" rx="118" ry="22" fill="none" stroke="rgba(255,255,255,0.32)" stroke-width="5" />
+            <ellipse cx="0" cy="-8" rx="92" ry="18" fill="rgba(255,255,255,0.08)" />
+            <path d="M-44,-6 C-24,-14 24,-14 44,-6" fill="rgba(255,255,255,0.12)" />
+            <ellipse cx="0" cy="-16" rx="48" ry="10" fill="rgba(255,255,255,0.1)" />
+          </g>
+        </g>
+
+        <!-- shooting stars -->
+        <g id="shooting-stars">
+          <g class="shoot s1" transform="translate(100,260)">
+            <line x1="0" y1="0" x2="220" y2="90" stroke="url(#shootTrail)" stroke-width="3" stroke-linecap="round" />
+            <circle class="shoot-head" cx="220" cy="90" r="3.5" fill="#fff" />
+          </g>
+          <g class="shoot s2" transform="translate(300,40)">
+            <line x1="0" y1="0" x2="260" y2="100" stroke="url(#shootTrail)" stroke-width="2.5" stroke-linecap="round" />
+            <circle class="shoot-head" cx="260" cy="100" r="3" fill="#fff" />
+          </g>
+          <g class="shoot s3" transform="translate(520,170)">
+            <line x1="0" y1="0" x2="200" y2="70" stroke="url(#shootTrail)" stroke-width="3.2" stroke-linecap="round" />
+            <circle class="shoot-head" cx="200" cy="70" r="3.8" fill="#fff" />
+          </g>
+        </g>
+      </svg>
+      <main>
+        <section class="welcome-screen">
+          <h1 class="title">Welcome to Cosmo Curi</h1>
+          <p class="subtitle">Explore the stars with friendly lessons</p>
+          <p id="statusMessage" class="status-message">Loading…</p>
+          <button id="startBtn" class="cta">Start learning?</button>
+        </section>
+
+        <section class="grades-screen hidden">
+          <h2 class="grades-title">Choose a Grade</h2>
+          <div class="grades-grid" id="gradesGrid"></div>
+          <button id="backBtn" class="back">← Back</button>
+        </section>
+
+        <section class="lesson-screen hidden">
+          <h2 class="lesson-title">Kindergarten Astronomy Unit: Our Sky and Space</h2>
+          <div class="lesson-summary">
+            <div class="lesson-goals">
+              <h3>Students will:</h3>
+              <ul>
+                <li>Identify the Sun, Moon and Stars</li>
+                <li>Understand the difference between day and night</li>
+                <li>Recognize that Earth is our home planet</li>
+                <li>Learn that astronauts explore space</li>
+              </ul>
+            </div>
+            <div class="lesson-plan">
+              <h3>Length: 5 lessons, 10-15 mins each</h3>
+              <ol>
+                <li>Lesson 1: The Sun</li>
+                <li>Lesson 2: The Moon</li>
+                <li>Lesson 3: Stars</li>
+                <li>Lesson 4: Day and Night</li>
+                <li>Lesson 5: Earth and Astronauts</li>
+              </ol>
+            </div>
+          </div>
+          <div class="lesson-actions">
+            <button id="lessonBackBtn" class="back">← Back to grades</button>
+            <button id="continueBtn" class="cta">Continue</button>
+          </div>
+        </section>
+
+        <section class="lesson-scroll-screen hidden">
+          <div class="scroll-page">
+            <div class="scroll-header">
+              <h2>Kindergarten Astronomy Unit: Lesson Activities</h2>
+              <p>Scroll through the lessons and activities in a bright, friendly astronomy-themed page.</p>
+            </div>
+            <div class="lesson-section">
+              <h3>Lesson 1: The Sun</h3>
+              <ul>
+                <li>Activity: Draw the sun and talk about daytime brightness.</li>
+                <li>Activity: Match sun pictures with daytime activities.</li>
+              </ul>
+            </div>
+            <div class="lesson-section">
+              <h3>Lesson 2: The Moon</h3>
+              <ul>
+                <li>Activity: Make a moon shape collage.</li>
+                <li>Activity: Compare the moon at night and during the day.</li>
+              </ul>
+            </div>
+            <div class="lesson-section">
+              <h3>Lesson 3: Stars</h3>
+              <ul>
+                <li>Activity: Count star stickers in the sky.</li>
+                <li>Activity: Talk about how stars twinkle.</li>
+              </ul>
+            </div>
+            <div class="lesson-section">
+              <h3>Lesson 4: Day and Night</h3>
+              <ul>
+                <li>Activity: Sort pictures into day or night.</li>
+                <li>Activity: Share what happens when the sun goes down.</li>
+              </ul>
+            </div>
+            <div class="lesson-section">
+              <h3>Lesson 5: Earth and Astronauts</h3>
+              <ul>
+                <li>Activity: Identify Earth as our home planet.</li>
+                <li>Activity: Pretend to be astronauts exploring space.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="lesson-actions">
+            <button id="backToLessonBtn" class="back">← Back to unit overview</button>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <noscript>
+      <div style="position:fixed;bottom:14px;left:14px;right:14px;padding:12px 16px;background:rgba(255,230,130,0.95);color:#081830;font-weight:700;border-radius:14px;box-shadow:0 12px 30px rgba(0,0,0,0.18);font-family:'Space Grotesk',sans-serif;z-index:10;text-align:center;">
+        JavaScript is required for Cosmo Curi to work. Please enable scripting or open the page through a local server.
+      </div>
+    </noscript>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>

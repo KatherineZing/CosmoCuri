@@ -1,0 +1,105 @@
+.root-font{font-family:'Space Grotesk',Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial}
+:root{
+  --blue:#0b2b5a;
+  --soft-yellow:#FFF3B0;
+  --accent:#3aa0ff;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:'Space Grotesk',Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;background:#081830 !important;color:#fff}
+.scene{position:relative;min-height:100vh;overflow:hidden}
+.sky{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+main{position:relative;z-index:2;display:flex;align-items:center;justify-content:center;height:100%;padding:80px 40px 40px}
+.welcome-screen,.grades-screen{max-width:900px;width:100%;text-align:center;padding:40px;border-radius:20px}
+.title{font-size:clamp(28px,6vw,56px);margin:0 0 12px;color:#ffeba3;text-shadow:0 14px 32px rgba(11,40,80,0.3), 0 0 10px rgba(255,255,255,0.18);letter-spacing:0.6px}
+.subtitle{margin:0 0 28px;color:#cfdff4;font-size:18px;text-shadow:0 3px 12px rgba(0,0,0,0.12)}
+.status-message{margin:0 0 24px;color:#b6e2ff;font-size:16px;opacity:0.9}
+.cta{background:linear-gradient(135deg,var(--accent),#ffd36b);border:none;padding:14px 26px;border-radius:14px;font-size:18px;cursor:pointer;color:white;box-shadow:0 8px 24px rgba(33,120,200,0.18);transition:transform .14s ease,box-shadow .14s ease}
+.cta:active{transform:translateY(2px)}
+.hidden{display:none}
+.grades-title{color:var(--soft-yellow);font-size:28px;margin-bottom:18px}
+.grades-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:14px;max-width:760px;margin:0 auto 20px}
+.grade-btn{background:transparent;border:2px solid rgba(11,43,90,0.12);padding:12px;border-radius:12px;font-weight:600;color:var(--blue);cursor:pointer;background:linear-gradient(180deg,rgba(255,255,255,0.35),rgba(255,255,255,0.02));backdrop-filter: blur(6px);transition:transform .12s ease,box-shadow .12s ease}
+.grade-btn:hover{transform:translateY(-4px);box-shadow:0 8px 24px rgba(11,43,90,0.08)}
+.back{background:none;border:none;color:var(--soft-yellow);font-size:16px;cursor:pointer;margin-top:10px}
+
+.lesson-screen{max-width:900px;width:100%;text-align:left;padding:40px;border-radius:20px;background:rgba(255,255,255,0.06);backdrop-filter:blur(14px)}
+.lesson-title{font-size:clamp(28px,4vw,44px);margin:0 0 20px;color:#ffeba3}
+.lesson-summary{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.lesson-summary h3{margin:0 0 14px;color:var(--soft-yellow);font-size:18px}
+.lesson-goals ul,.lesson-plan ol{margin:0;padding-left:22px;color:#e9f1ff;line-height:1.75}
+.lesson-goals li,.lesson-plan li{margin-bottom:12px}
+.lesson-plan ol{list-style:decimal inside}
+.lesson-actions{margin-top:28px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.lesson-actions .cta{padding:12px 24px;font-size:16px}
+.lesson-detail-screen{max-width:900px;width:100%;text-align:left;padding:40px;border-radius:20px;background:rgba(255,255,255,0.06);backdrop-filter:blur(14px);margin-top:24px}
+.lesson-detail-text{color:#e9f1ff;font-size:1rem;line-height:1.8;margin:0 0 20px}
+
+@media (max-width:760px){
+  .lesson-summary{grid-template-columns:1fr}
+}
+
+/* small device adjustments */
+@media (max-width:520px){
+  .title{font-size:28px}
+  .cta{width:100%}
+}
+
+/* subtle vignette */
+.scene::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 10% 10%,rgba(255,255,255,0.08),transparent 15%,transparent 60%,rgba(0,0,0,0.08) 100%);mix-blend-mode:overlay}
+
+/* star twinkle animation */
+
+.star{fill:#fff;opacity:0.95}
+
+
+/* shooting star animation (glowing streaks) */
+#shooting-stars .shoot{opacity:0}
+#shooting-stars line{mix-blend-mode:screen;filter:blur(1.2px);stroke-linecap:round;opacity:0.9}
+#shooting-stars .shoot-head{filter:drop-shadow(0 12px 28px rgba(255,255,255,0.95));mix-blend-mode:screen;opacity:0.95}
+
+/* s1: constant-speed shooting star motion */
+.s1{animation:shoot1 2.4s linear infinite;animation-delay:0s;animation-fill-mode:forwards}
+@keyframes shoot1{
+  0%{opacity:0;transform:translate(100px,260px)}
+  8%{opacity:1;transform:translate(150px,300px)}
+  82%{opacity:1;transform:translate(250px,350px)}
+  100%{opacity:0;transform:translate(280px,370px)}
+}
+
+/* s2: constant-speed shooting star motion */
+.s2{animation:shoot2 2.7s linear infinite;animation-delay:0.35s;animation-fill-mode:forwards}
+@keyframes shoot2{
+  0%{opacity:0;transform:translate(300px,40px)}
+  8%{opacity:1;transform:translate(345px,80px)}
+  82%{opacity:1;transform:translate(460px,150px)}
+  100%{opacity:0;transform:translate(490px,165px)}
+}
+
+/* s3: constant-speed shooting star motion */
+.s3{animation:shoot3 3.0s linear infinite;animation-delay:0.85s;animation-fill-mode:forwards}
+@keyframes shoot3{
+  0%{opacity:0;transform:translate(520px,170px)}
+  8%{opacity:1;transform:translate(560px,200px)}
+  82%{opacity:1;transform:translate(650px,265px)}
+  100%{opacity:0;transform:translate(680px,285px)}
+}
+
+/* subtle extra glow for the trail (duplicate faint stroke) */
+#shooting-stars line{stroke-width:6;opacity:0.28}
+
+
+
+/* planet styling via CSS selectors for SVG elements */
+
+circle[fill="#FFB26B"]{filter:drop-shadow(0 6px 18px rgba(255,178,107,0.18))}
+.planet-ring{filter:drop-shadow(0 8px 22px rgba(255,120,120,0.12));mix-blend-mode:screen}
+
+/* grade buttons: filled gradient look */
+.grade-btn{background:linear-gradient(135deg,#7fd3ff 0%,#6bb3e8 40%,#ffd36b 100%);border:none;color:var(--blue);padding:12px;border-radius:12px;font-weight:700;cursor:pointer;box-shadow:0 10px 26px rgba(11,43,90,0.12);transition:transform .12s ease,box-shadow .12s ease,opacity .12s ease}
+.grade-btn:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(11,43,90,0.14)}
+.grade-btn:active{transform:translateY(-2px)}
+
+
+/* stronger glow for titles */
+.title{filter:drop-shadow(0 10px 22px rgba(59,120,200,0.08))}
+
